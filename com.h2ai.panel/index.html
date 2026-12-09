@@ -1,0 +1,39 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>HTML to Illustrator</title>
+<style>
+  html,body{margin:0;background:#323232;color:#d6d6d6;font:12px/1.4 "Adobe Clean",system-ui,sans-serif}
+  body{padding:12px}
+  label{display:block;margin:10px 0 3px;color:#a8a8a8;font-size:11px}
+  input[type=text],select{width:100%;box-sizing:border-box;background:#1f1f1f;color:#eee;border:1px solid #4a4a4a;border-radius:3px;padding:6px;font:inherit}
+  .row{display:flex;gap:8px}.row>div{flex:1}
+  .chk{display:flex;align-items:center;gap:6px;margin:8px 0 0;color:#d6d6d6;font-size:12px}
+  button{width:100%;margin-top:14px;padding:9px;border:0;border-radius:14px;background:#2680eb;color:#fff;font:600 12px inherit;cursor:pointer}
+  button:disabled{opacity:.5;cursor:wait}
+  #log{margin-top:10px;white-space:pre-wrap;color:#9ad;min-height:48px;font-size:11px}
+  #log.err{color:#ff7b72}#log.ok{color:#7ee787}
+  small{color:#8a8a8a}
+  .by{margin-top:14px;padding-top:10px;border-top:1px solid #444;text-align:center;color:#a8a8a8;font-size:11px}
+  .by b{color:#ff9a00;font-weight:600}
+</style></head>
+<body>
+  <label for="url">Page URL</label>
+  <input id="url" type="text" placeholder="https://example.com" spellcheck="false">
+  <div class="row">
+    <div><label for="device">Viewport</label>
+      <select id="device">
+        <option value="1440x900">Desktop 1440</option>
+        <option value="1280x800">Laptop 1280</option>
+        <option value="768x1024">Tablet 768</option>
+        <option value="390x844">Mobile 390</option>
+      </select></div>
+    <div><label for="layers">Layers</label>
+      <select id="layers"><option value="simple">Simplified</option><option value="full">Full DOM</option><option value="flat">Flat</option></select></div>
+  </div>
+  <div class="chk"><input type="checkbox" id="images" checked><span>Embed images</span></div>
+  <div class="chk"><input type="checkbox" id="shadows" checked><span>Box shadows</span></div>
+  <button id="go">Capture &amp; open in Illustrator</button>
+  <div id="log"></div>
+  <small>Needs Chrome, Edge or Brave installed. Files are also saved to Documents/HTML to Illustrator.</small>
+<div class="by">Made_by <b>Rushiraj Bholane</b></div>
+<script src="panel.js"></script>
+</body></html>
